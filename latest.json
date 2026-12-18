@@ -1,0 +1,9 @@
+{
+  "mobile": {
+    "version": "0.4.43",
+    "url": "https://github.com/ttttdiva/MediaAtlas-Releases/releases/download/v0.4.43/MediaAtlas-Android.apk",
+    "notes": "自動更新を41_AoiTalk方式（標準方式）へ移行しました。latest.jsonによる更新検出、DownloadManagerでのダウンロード、完了通知タップからのインストールに対応します。",
+    "date": "2026-12-19",
+    "bytes": 49345039
+  }
+}
