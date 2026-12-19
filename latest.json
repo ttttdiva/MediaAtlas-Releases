@@ -1,9 +1,9 @@
 {
   "mobile": {
-    "version": "0.4.43",
-    "url": "https://github.com/ttttdiva/MediaAtlas-Releases/releases/download/v0.4.43/MediaAtlas-Android.apk",
-    "notes": "自動更新を41_AoiTalk方式（標準方式）へ移行しました。latest.jsonによる更新検出、DownloadManagerでのダウンロード、完了通知タップからのインストールに対応します。",
+    "version": "0.4.44",
+    "url": "https://github.com/ttttdiva/MediaAtlas-Releases/releases/download/v0.4.44/MediaAtlas-Android.apk",
+    "notes": "モバイルビューアの先読み修正\n\n- 前後にめくった先の画像の先読みダウンロードを、めくった瞬間に破棄して最初から読み直していた問題を修正。表示側が進行中の先読みに合流するようにし、同じ画像を二重に取得しない\n- 先読みの取得経路を表示時と同じ経路に統一し、デコード済みキャッシュまで温める\n- 先読み済み画像への移動で「原寸を読み込み中」表示が一瞬出てちらつく問題を抑制（実際に待つ場合だけ表示）\n- 検証済み原本キャッシュの再ハッシュを省略し、めくり時の待ちを短縮",
     "date": "2026-12-19",
-    "bytes": 49345039
+    "bytes": 49347127
   }
 }
