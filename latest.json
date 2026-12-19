@@ -1,9 +1,9 @@
 {
   "mobile": {
-    "version": "0.4.45",
-    "url": "https://github.com/ttttdiva/MediaAtlas-Releases/releases/download/v0.4.45/MediaAtlas-Android.apk",
-    "notes": "モバイルビューアのめくり点滅修正\n\n- 先読み済みの画像へめくった瞬間に一瞬黒く点滅する問題を修正。隣接ページで表示していたサムネイルをそのまま下敷きとして引き継ぎ、原寸が表示されるまで空白フレームを挟まないようにした\n- めくり時のスピナー即表示と、隣接ページと現在ページの背景色の差によるちらつきも解消",
+    "version": "0.4.46",
+    "url": "https://github.com/ttttdiva/MediaAtlas-Releases/releases/download/v0.4.46/MediaAtlas-Android.apk",
+    "notes": "モバイルビューアのズーム挙動を修正しました。\n\n- 2本指で拡大した時に、拡大の中心が急に横へずれる問題を修正しました。指の中心にある画像の位置が、そのまま中心に留まります。\n- ダブルタップでの拡大・縮小が、瞬間的な切り替えではなく滑らかなアニメーションになりました。タップした位置を中心に拡大・縮小します。",
     "date": "2026-12-19",
-    "bytes": 49347539
+    "bytes": 49349059
   }
 }
