@@ -1,9 +1,9 @@
 {
   "mobile": {
-    "version": "0.4.47",
-    "url": "https://github.com/ttttdiva/MediaAtlas-Releases/releases/download/v0.4.47/MediaAtlas-Android.apk",
-    "notes": "作品URL取り込み画面を整理し、PC APIの自動起動・電源トグル（LED表示）・失敗理由の詳細表示を追加しました。\n\n- PC API の状態表示LED（緑＝接続中／灰色＝停止中／起動中・停止中・失敗）と電源トグルボタンを追加し、画面表示中は外部起動・停止にも追随するようにしました。\n- 「PCへ取り込みを依頼」「送信」「同じIDで再試行」の明示操作時に、PC APIが停止中なら自動起動して進捗を表示してから送信するようにしました。\n- 「以前の下書きを復元」「PCのAPIを起動して再確認」「受付履歴を更新」の大きな文字ボタンを整理し、受付履歴の更新は回転アニメーション付きアイコンボタンにしました。\n- PC APIの接続不可・認証不可・タイムアウト・起動/停止失敗などの原因を区別して画面に表示するようにしました。",
-    "date": "2026-12-21",
-    "bytes": 49403339
+    "version": "0.4.48",
+    "url": "https://github.com/ttttdiva/MediaAtlas-Releases/releases/download/v0.4.48/MediaAtlas-Android.apk",
+    "notes": "## MediaAtlas Android 0.4.48\n\n- 外出先ポータル（az-vnetspace.com/mediaatlas）および DDNS 経由で、署名付き単発作品 URL 取り込み（X / Pixiv）を送信・状態確認できるようになりました。\n- 自宅 LAN / USB 接続時のフォールバック経路および同一 client_id の冪等再送に対応しています。",
+    "date": "2026-12-23",
+    "bytes": 49408703
   }
 }
