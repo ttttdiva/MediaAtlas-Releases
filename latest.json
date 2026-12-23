@@ -1,9 +1,9 @@
 {
   "mobile": {
-    "version": "0.4.48",
-    "url": "https://github.com/ttttdiva/MediaAtlas-Releases/releases/download/v0.4.48/MediaAtlas-Android.apk",
-    "notes": "## MediaAtlas Android 0.4.48\n\n- 外出先ポータル（az-vnetspace.com/mediaatlas）および DDNS 経由で、署名付き単発作品 URL 取り込み（X / Pixiv）を送信・状態確認できるようになりました。\n- 自宅 LAN / USB 接続時のフォールバック経路および同一 client_id の冪等再送に対応しています。",
+    "version": "0.4.49",
+    "url": "https://github.com/ttttdiva/MediaAtlas-Releases/releases/download/v0.4.49/MediaAtlas-Android.apk",
+    "notes": "- 作品URL取り込み画面の下部に「お気に入り画像として保存」「作例として保存」の2経路アップロードを追加しました。\n- 原本バイト列を無劣化で送信し、プロンプト等の生成メタデータの有無に応じた統一タグ（プロンプトあり／メタデータなし）を自動付与します。",
     "date": "2026-12-23",
-    "bytes": 49408703
+    "bytes": 49416875
   }
 }
