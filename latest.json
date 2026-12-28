@@ -1,9 +1,9 @@
 {
   "mobile": {
-    "version": "0.4.49",
-    "url": "https://github.com/ttttdiva/MediaAtlas-Releases/releases/download/v0.4.49/MediaAtlas-Android.apk",
-    "notes": "- 作品URL取り込み画面の下部に「お気に入り画像として保存」「作例として保存」の2経路アップロードを追加しました。\n- 原本バイト列を無劣化で送信し、プロンプト等の生成メタデータの有無に応じた統一タグ（プロンプトあり／メタデータなし）を自動付与します。",
-    "date": "2026-12-23",
-    "bytes": 49416875
+    "version": "0.4.51",
+    "url": "https://github.com/ttttdiva/MediaAtlas-Releases/releases/download/v0.4.51/MediaAtlas-Android.apk",
+    "notes": "- PCが混んでいるときに一覧の縮小画像が「プレビュー不可」のまま止まる問題を直しました。間隔を空けて取り直し、待つ間は読み込み中の印を出します。\n- 作品URL取り込み・設定・ライブラリ登録・Hugging Face・ギャラリー・作品・フォルダー画面から、不要な説明文と補足行を削除しました。",
+    "date": "2026-12-28",
+    "bytes": 49415443
   }
 }
