@@ -1,9 +1,9 @@
 {
   "mobile": {
-    "version": "0.4.52",
-    "url": "https://github.com/ttttdiva/MediaAtlas-Releases/releases/download/v0.4.52/MediaAtlas-Android.apk",
-    "notes": "- アプリの更新を、通知を使わずにアプリの中だけで完了できるようにしました。受信量と進み具合を画面に出し、終わったらそのままインストールへ進めます。\n- 作品タブの「同人誌」と「R-18同人誌」を分け、呼び名をパソコン版とそろえました。\n- タグの分類名「評価」を「閲覧区分」に改めました。",
+    "version": "0.4.53",
+    "url": "https://github.com/ttttdiva/MediaAtlas-Releases/releases/download/v0.4.53/MediaAtlas-Android.apk",
+    "notes": "Android生成カタログで共有の非表示状態（visibility.json）を参照するようになりました。\n\n- 生成カタログ画面の「複数選択」から、選択した画像（1件でも可）をまとめて非表示・再表示できます。\n- 「非表示のみ表示」で非表示にした生成画像だけを一覧できます。\n- 非表示状態は原本SHA-256単位の共有正本（visibility.json）と端末キャッシュで管理し、別の画像は巻き込みません。\n- オフライン時は端末に保存し、次回同期で共有正本へ反映します。",
     "date": "2026-12-31",
-    "bytes": 49425267
+    "bytes": 49441511
   }
 }
