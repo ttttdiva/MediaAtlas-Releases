@@ -1,9 +1,9 @@
 {
   "mobile": {
-    "version": "0.4.53",
-    "url": "https://github.com/ttttdiva/MediaAtlas-Releases/releases/download/v0.4.53/MediaAtlas-Android.apk",
-    "notes": "Android生成カタログで共有の非表示状態（visibility.json）を参照するようになりました。\n\n- 生成カタログ画面の「複数選択」から、選択した画像（1件でも可）をまとめて非表示・再表示できます。\n- 「非表示のみ表示」で非表示にした生成画像だけを一覧できます。\n- 非表示状態は原本SHA-256単位の共有正本（visibility.json）と端末キャッシュで管理し、別の画像は巻き込みません。\n- オフライン時は端末に保存し、次回同期で共有正本へ反映します。",
+    "version": "0.4.54",
+    "url": "https://github.com/ttttdiva/MediaAtlas-Releases/releases/download/v0.4.54/MediaAtlas-Android.apk",
+    "notes": "生成画像の絞り込みフィルターを刷新しました。\n\n- 制作区分（自作・参考/サンプル・未分類）、R-18区分（R-18・全年齢・不明）、採用区分（採用・試作・未分類）を独立した軸で絞り込めるようになりました。\n- 生成タブからワンタップで「自作 R-18」へ絞り込めるチップを追加し、詳細条件は1か所にまとめました。\n- R-18絞り込み時に未同期のHugging Face生成カタログが除外される不具合を解消しました。",
     "date": "2026-12-31",
-    "bytes": 49441511
+    "bytes": 49449815
   }
 }
