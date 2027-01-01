@@ -1,9 +1,9 @@
 {
   "mobile": {
-    "version": "0.4.54",
-    "url": "https://github.com/ttttdiva/MediaAtlas-Releases/releases/download/v0.4.54/MediaAtlas-Android.apk",
-    "notes": "生成画像の絞り込みフィルターを刷新しました。\n\n- 制作区分（自作・参考/サンプル・未分類）、R-18区分（R-18・全年齢・不明）、採用区分（採用・試作・未分類）を独立した軸で絞り込めるようになりました。\n- 生成タブからワンタップで「自作 R-18」へ絞り込めるチップを追加し、詳細条件は1か所にまとめました。\n- R-18絞り込み時に未同期のHugging Face生成カタログが除外される不具合を解消しました。",
-    "date": "2026-12-31",
-    "bytes": 49449815
+    "version": "0.4.55",
+    "url": "https://github.com/ttttdiva/MediaAtlas-Releases/releases/download/v0.4.55/MediaAtlas-Android.apk",
+    "notes": "手動URL取り込みの重複処理スキップと配送状態表示を改善しました。\n\n- 既に登録済みのURLを手動取り込みした際、再取得や再処理を行わず既登録のメディアを開けるようにしました。\n- PC側の配送状態（配送中・配送失敗・再試行可能）を実際の受領票（receipt）に基づいて表示します。",
+    "date": "2027-01-01",
+    "bytes": 49451979
   }
 }
