@@ -1,9 +1,9 @@
 {
   "mobile": {
-    "version": "0.4.55",
-    "url": "https://github.com/ttttdiva/MediaAtlas-Releases/releases/download/v0.4.55/MediaAtlas-Android.apk",
-    "notes": "手動URL取り込みの重複処理スキップと配送状態表示を改善しました。\n\n- 既に登録済みのURLを手動取り込みした際、再取得や再処理を行わず既登録のメディアを開けるようにしました。\n- PC側の配送状態（配送中・配送失敗・再試行可能）を実際の受領票（receipt）に基づいて表示します。",
-    "date": "2027-01-01",
-    "bytes": 49451979
+    "version": "0.4.56",
+    "url": "https://github.com/ttttdiva/MediaAtlas-Releases/releases/download/v0.4.56/MediaAtlas-Android.apk",
+    "notes": "生成カタログの最新の一覧を読み込めるようにしました。\n\n- 生成カタログの保存先が複数のリポジトリに分かれていても、一覧の更新とサムネイルの表示ができます。",
+    "date": "2027-01-02",
+    "bytes": 49452355
   }
 }
